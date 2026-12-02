@@ -1,0 +1,54 @@
+.app {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.cabecalho {
+  padding: 1rem 0;
+  border-bottom: 1px solid #dddddd;
+}
+
+.menu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding: 0;
+  list-style: none;
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+.card {
+  padding: 1rem;
+  border: 1px solid #dddddd;
+  border-radius: 0.5rem;
+}
+
+.card strong {
+  font-size: 2rem;
+}
+
+.rodape {
+  margin-top: 2rem;
+  padding-top: 1rem;
+  border-top: 1px solid #dddddd;
+  text-align: center;
+}
+
+@media (min-width: 768px) {
+  .dashboard-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .dashboard-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
